@@ -14,3 +14,6 @@ drift-vertical/shots_ai/
 drift-vertical/models/
 drift-vertical/shots_ai2/
 drift-vertical/cut/
+# sixflags: Drive source footage (large, trade-partner material)
+sixflags/source/
+sixflags/sheets/
