@@ -17,3 +17,7 @@ drift-vertical/cut/
 # sixflags: Drive source footage (large, trade-partner material)
 sixflags/source/
 sixflags/sheets/
+layali/tmp/
+layali/songs/*.mp4
+layali/src/
+layali/songs/*.wav

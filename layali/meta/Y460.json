@@ -1,0 +1,20 @@
+{"id":"1HFZuYqqqT_8QKfQwYzOvGELxu6VIcf7T","key":"Y460","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "24000/1001",
+            "side_data_list": [
+                {
+                    "rotation": -90
+                }
+            ]
+        }
+    ],
+    "format": {
+        "duration": "5.126667"
+    }
+}}

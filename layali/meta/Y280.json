@@ -1,0 +1,15 @@
+{"id":"1v02gH45-XEicdRFNOTaWli6_xobhZsah","key":"Y280","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "60000/1001"
+        }
+    ],
+    "format": {
+        "duration": "5.822500"
+    }
+}}

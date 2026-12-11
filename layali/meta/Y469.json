@@ -1,0 +1,20 @@
+{"id":"1881N7pCITrQoj6DrlPgpotoOM_zU9wpo","key":"Y469","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "side_data_list": [
+                {
+                    "rotation": 90
+                }
+            ]
+        }
+    ],
+    "format": {
+        "duration": "40.933333"
+    }
+}}

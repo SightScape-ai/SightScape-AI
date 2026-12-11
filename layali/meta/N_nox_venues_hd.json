@@ -1,0 +1,15 @@
+{"id":"1VHhDHlV33lDok0jWcybrNzIOgd6blw0t","key":"N_nox_venues_hd","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 576,
+            "height": 1024,
+            "r_frame_rate": "30/1"
+        }
+    ],
+    "format": {
+        "duration": "25.513991"
+    }
+}}

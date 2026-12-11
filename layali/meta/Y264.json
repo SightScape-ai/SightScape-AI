@@ -1,0 +1,15 @@
+{"id":"1IOxNOuUKzGU_nTgcn3pA909rQLTEqA1L","key":"Y264","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "30/1"
+        }
+    ],
+    "format": {
+        "duration": "14.700000"
+    }
+}}

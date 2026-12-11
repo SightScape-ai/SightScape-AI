@@ -1,0 +1,15 @@
+{"id":"12s911Rq0O1KYkYmSgC-FomRfY2epM2df","key":"Y370","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "30/1"
+        }
+    ],
+    "format": {
+        "duration": "12.866667"
+    }
+}}

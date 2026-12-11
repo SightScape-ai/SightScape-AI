@@ -1,0 +1,15 @@
+{"id":"1UH5FYJaXIW6P0ntoFG9-lyvVuUqsR8j2","key":"Y400","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "60000/1001"
+        }
+    ],
+    "format": {
+        "duration": "6.058667"
+    }
+}}

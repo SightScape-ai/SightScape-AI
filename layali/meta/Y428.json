@@ -1,0 +1,20 @@
+{"id":"1nJiXLNl4hu98fiTe0RxK_DyhqxLF98EN","key":"Y428","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30000/1001",
+            "side_data_list": [
+                {
+                    "rotation": -90
+                }
+            ]
+        }
+    ],
+    "format": {
+        "duration": "11.120000"
+    }
+}}

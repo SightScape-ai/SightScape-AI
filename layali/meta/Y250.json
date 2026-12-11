@@ -1,0 +1,15 @@
+{"id":"1sF-GC_TySioyz75-b5I9-mYVON0785WL","key":"Y250","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "60000/1001"
+        }
+    ],
+    "format": {
+        "duration": "3.737067"
+    }
+}}

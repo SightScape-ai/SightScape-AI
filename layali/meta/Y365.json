@@ -1,0 +1,15 @@
+{"id":"1y_t0EhOuKc_ldGKxQvB_05a4ZrMZ6sLv","key":"Y365","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "60000/1001"
+        }
+    ],
+    "format": {
+        "duration": "5.939267"
+    }
+}}

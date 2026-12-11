@@ -1,0 +1,15 @@
+{"id":"17zMME3Atp-urc5lv8fxKDATW23_s02c2","key":"Y306","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "30/1"
+        }
+    ],
+    "format": {
+        "duration": "8.033333"
+    }
+}}

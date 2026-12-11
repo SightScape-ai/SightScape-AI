@@ -1,0 +1,15 @@
+{"id":"112h3xmNdbRkTz17JRDPQfzyY5vvBM8Gc","key":"Y384","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "60000/1001"
+        }
+    ],
+    "format": {
+        "duration": "3.937267"
+    }
+}}

@@ -1,0 +1,15 @@
+{"id":"1ZUdzKX1shvr7w3vK3t8hDGHbiLCi1fwo","key":"Y204","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "30/1"
+        }
+    ],
+    "format": {
+        "duration": "8.266667"
+    }
+}}

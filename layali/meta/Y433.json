@@ -1,0 +1,20 @@
+{"id":"1mznxiR0WijPsDbeujwWtxRBmAXfuT0WA","key":"Y433","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30000/1001",
+            "side_data_list": [
+                {
+                    "rotation": -90
+                }
+            ]
+        }
+    ],
+    "format": {
+        "duration": "13.305000"
+    }
+}}

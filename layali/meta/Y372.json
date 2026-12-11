@@ -1,0 +1,15 @@
+{"id":"1kk_PKOKvWhfZogWphtLpVl-3Xgm2s6BS","key":"Y372","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "30/1"
+        }
+    ],
+    "format": {
+        "duration": "15.200000"
+    }
+}}

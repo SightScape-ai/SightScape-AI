@@ -1,0 +1,15 @@
+{"id":"1AIzxjuX901u80xRGzJTyBlL9P_6tr1sH","key":"N_IMG_4242","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "30/1"
+        }
+    ],
+    "format": {
+        "duration": "73.348980"
+    }
+}}

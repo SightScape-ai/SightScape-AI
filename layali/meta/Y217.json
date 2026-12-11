@@ -1,0 +1,15 @@
+{"id":"1z_gpi_fD5NZmO85EzMHMF57XDWxgO5ss","key":"Y217","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "30/1"
+        }
+    ],
+    "format": {
+        "duration": "6.466667"
+    }
+}}

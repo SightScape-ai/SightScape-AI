@@ -1,0 +1,15 @@
+{"id":"1idqiyFBI_Cevs_Q0uXxxVIAyc5BCBdLi","key":"Y151","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "30/1"
+        }
+    ],
+    "format": {
+        "duration": "13.066667"
+    }
+}}

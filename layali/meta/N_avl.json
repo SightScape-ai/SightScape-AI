@@ -1,0 +1,15 @@
+{"id":"1BD4DYAcEiKYT2kQzzzpCjSAwISZqzvkm","key":"N_avl","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 480,
+            "height": 854,
+            "r_frame_rate": "30/1"
+        }
+    ],
+    "format": {
+        "duration": "27.164490"
+    }
+}}

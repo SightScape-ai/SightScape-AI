@@ -1,0 +1,15 @@
+{"id":"1CHHSx_kL9-Cp46C56VFegvdsJTOV7c7H","key":"Y378","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "60000/1001"
+        }
+    ],
+    "format": {
+        "duration": "6.623300"
+    }
+}}

@@ -1,0 +1,15 @@
+{"id":"1bIjEIXi-tr7rluydUxKiyATOZRAarDOx","key":"N_nox_riyadh_promo","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "2997/100"
+        }
+    ],
+    "format": {
+        "duration": "75.823311"
+    }
+}}

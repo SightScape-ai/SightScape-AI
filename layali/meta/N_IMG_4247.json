@@ -1,0 +1,15 @@
+{"id":"1CACWsFepR8mmkJdk916A25HCKaWgmU0E","key":"N_IMG_4247","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1276,
+            "height": 718,
+            "r_frame_rate": "24/1"
+        }
+    ],
+    "format": {
+        "duration": "133.511882"
+    }
+}}

@@ -1,0 +1,15 @@
+{"id":"1S-mlOi_Kual1wunbgjjW1u4-yBy7Sw0r","key":"N_nox_jeddah_promo","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "24000/1001"
+        }
+    ],
+    "format": {
+        "duration": "75.878095"
+    }
+}}

@@ -1,0 +1,15 @@
+{"id":"1ClBoKfhamm2ZeR-88FSOTuoPaq8TXeBd","key":"N_walk_vip","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "30/1"
+        }
+    ],
+    "format": {
+        "duration": "25.586984"
+    }
+}}

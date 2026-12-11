@@ -1,0 +1,20 @@
+{"id":"1Naga7NnYsySfQHZznY5D3vTfkCSIAxpe","key":"Y431","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "60/1",
+            "side_data_list": [
+                {
+                    "rotation": -90
+                }
+            ]
+        }
+    ],
+    "format": {
+        "duration": "25.328333"
+    }
+}}

@@ -1,0 +1,15 @@
+{"id":"1zpzHjzJQJ5RkFuroNXzp-cQwV4mFgpLw","key":"Y380","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "30/1"
+        }
+    ],
+    "format": {
+        "duration": "24.100000"
+    }
+}}

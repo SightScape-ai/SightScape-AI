@@ -1,0 +1,15 @@
+{"id":"1POIfu33ihM4HAmu10l9PwmbtX4ooaUkH","key":"Y320","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "30/1"
+        }
+    ],
+    "format": {
+        "duration": "6.766667"
+    }
+}}

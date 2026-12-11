@@ -1,0 +1,15 @@
+{"id":"1p5VASc-K3zyaHFNF7a-9BgZQk8dtG0Gg","key":"Y045","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "60000/1001"
+        }
+    ],
+    "format": {
+        "duration": "4.721400"
+    }
+}}

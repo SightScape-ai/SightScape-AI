@@ -1,0 +1,15 @@
+{"id":"1e2G15alOnoK31Icxdv9ueIa46XtS4vSv","key":"N_nox_camp_video","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 2160,
+            "height": 3840,
+            "r_frame_rate": "30/1"
+        }
+    ],
+    "format": {
+        "duration": "47.466667"
+    }
+}}

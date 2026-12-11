@@ -1,0 +1,15 @@
+{"id":"1Utb42wQXuB1TUo5-oD0jDT02-YfdLL2u","key":"N_nox_ceremony","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "60000/1001"
+        }
+    ],
+    "format": {
+        "duration": "96.060952"
+    }
+}}

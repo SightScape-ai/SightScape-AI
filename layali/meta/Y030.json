@@ -1,0 +1,15 @@
+{"id":"1ny_gHf-mR1Xpm1X1I67k_LvCRqKmt95G","key":"Y030","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "30/1"
+        }
+    ],
+    "format": {
+        "duration": "18.833333"
+    }
+}}

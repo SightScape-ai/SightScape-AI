@@ -1,0 +1,15 @@
+{"id":"1FUhCL42VqhqkAm0yiqT-KSpWDahmMisa","key":"N_alfanar2","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "60000/1001"
+        }
+    ],
+    "format": {
+        "duration": "109.175733"
+    }
+}}

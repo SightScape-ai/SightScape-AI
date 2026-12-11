@@ -1,0 +1,15 @@
+{"id":"1latpj-CHbeBD_zH_0d4JjNSpk3i1Hswz","key":"Y054","probe":{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1728,
+            "height": 3072,
+            "r_frame_rate": "30/1"
+        }
+    ],
+    "format": {
+        "duration": "63.533333"
+    }
+}}
