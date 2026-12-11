@@ -1,0 +1,27 @@
+# V1 "وين بتكون أول دقيقة في 2027؟" countdown hook
+song S1
+first 6.08
+shot Y258 1.0 6
+shot Y399 0.0 2
+shot Y241 0.3 2
+shot Y093 1.7 2
+shot Y323 3.4 4 0.10
+shot Y423 19.0 4
+shot Y148 0.4 4
+shot Y441 16.3 4
+shot Y022 5.2 4
+shot Y112 0.5 4
+shot Y359 1.0 4
+shot Y306 4.0 4
+shot Y033 17.9 4
+shot Y410 1.9 4
+shot Y055 76.3 4 0.03
+tail 2.6
+text v1_hook 0 6
+text v1_3 6 8
+text v1_2 8 10
+text v1_1 10 12
+text v1_a 16 24
+text v1_b 24 32
+text v1_c 32 40
+text end 52 -1

@@ -1,0 +1,24 @@
+# V4 "رأس السنة بس هالمرة في قلب الصحراء" Nox Camp location
+song S10
+first 0.163
+shot N_avl 7.0 8
+shot N_nox_camp_video 23.7 4
+shot N_nox_camp_video 5.9 4
+shot N_nox_camp_video 0.0 4
+shot N_nox_camp_video 9.9 4
+shot N_nox_camp_video 11.9 4
+shot N_nox_camp_video 13.8 4
+shot N_nox_camp_video 27.7 4
+shot N_avl 0.0 4
+shot Y022 5.2 4
+shot Y112 0.5 4
+shot Y441 16.3 4
+shot Y423 26.0 4
+shot Y055 76.3 4 0.03
+tail 2.6
+text v4_hook 0 8
+text v4_a 8 16
+text v4_b 20 28
+text v4_c 32 40
+text v4_d 40 48
+text end 56 -1

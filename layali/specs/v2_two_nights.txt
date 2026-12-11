@@ -1,0 +1,21 @@
+# V2 "ليلتين بس!" two nights
+song S7
+first 6.85
+shot Y410 2.0 4
+shot Y112 0.5 4
+shot Y022 5.3 4
+shot Y324 5.8 4
+shot Y283 1.8 4
+shot Y034 2.0 4
+shot Y151 3.3 4
+shot Y336 0.3 4
+shot Y148 0.4 4
+shot Y323 21.5 4 0.03
+tail 2.0
+text v2_hook 0 8
+text v2_a 8 12
+text v2_b 12 16
+text v2_c 16 24
+text v2_d 24 32
+text v2_e 32 36
+text end 36 -1

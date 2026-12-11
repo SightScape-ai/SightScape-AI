@@ -1,0 +1,23 @@
+# V5 "عيشها VIP"
+song S2
+first 6.896
+shot Y093 1.5 2
+shot Y034 2.0 2
+shot Y441 16.3 2
+shot Y220 4.0 2
+shot Y467 48.0 2
+shot N_nox_jeddah_promo 31.6 2
+shot N_nox_jeddah_promo 37.9 2
+shot N_nox_jeddah_promo 9.5 2
+shot Y210 4.3 2
+shot Y261 0.0 2
+shot Y295 4.4 2
+shot Y148 0.4 2
+shot Y323 21.5 2 0.03
+tail 2.6
+text v5_hook 0 6
+text v5_a 6 10
+text v5_b 10 14
+text v5_c 14 18
+text v5_d 18 22
+text end 24 -1
