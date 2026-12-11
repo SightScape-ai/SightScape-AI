@@ -42,6 +42,14 @@ const pages = {
           <div class="sm">مخيم نوكس · جدة</div>
           <div class="btn" style="margin-top:50px">احجز الحين</div>
           <div class="pill" style="margin-top:40px">${logo}</div></div>`,
+  // remakes of last year's edits
+  r1_hook: top(`<div class="big">رجعت ليالي<br>رأس السنة</div><div class="tag">وهالسنة في مخيم نوكس جدة</div>`),
+  r2_hook: top(`<div class="big">جاهز لـ <span class="o">2027</span>؟</div><div class="tag">ليالي رأس السنة · مخيم نوكس</div>`),
+  r3_hook: top(`<div class="big">سهرة رأس السنة</div><div class="mid">بس هالمرة<br><span class="o">في قلب الصحراء</span></div>`),
+  r4_hook: top(`<div class="big">ليلة رأس السنة</div><div class="tag navy">31 ديسمبر و 1 يناير</div>`),
+  r6_hook: top(`<div class="big">عد تنازلي<br><span class="o">ما ينتسى</span></div><div class="tag">في مخيم نوكس جدة</div>`),
+  r7_hook: top(`<div class="big">كل هذا<br><span class="o">في ليلة وحدة!</span></div><div class="tag">ليالي رأس السنة</div>`),
+  r_nox: bot(`<div class="tag">مخيم نوكس · جدة</div>`),
   // V1 countdown
   v1_hook: top(`<div class="mid">وين بتكون</div><div class="big">أول دقيقة</div><div class="big o" style="margin-top:-20px">في 2027؟</div>`),
   v1_3: mid(`<div class="huge">3</div>`),

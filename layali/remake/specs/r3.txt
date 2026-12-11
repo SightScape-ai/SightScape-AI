@@ -1,0 +1,10 @@
+src remake/src/R3_IMG_7332.mov
+rep 0.0 2.267 N_avl 0.0
+rep 10.733 12.1 N_nox_camp_video 27.7
+rep 13.3 14.433 N_nox_camp_video 12.4
+rep 17.233 18.5 N_nox_camp_video 5.9
+rep 18.5 19.667 N_nox_camp_video 0.0
+rep 22.1 22.9 N_nox_camp_video 14.4
+text r3_hook 0 2.267
+text r_nox 17.233 19.667
+text end 28.25 -1

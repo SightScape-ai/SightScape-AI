@@ -1,0 +1,7 @@
+src remake/src/R1_IMG_8054.mov
+rep 7 8.3 N_nox_camp_video 29.7
+rep 16.75 18.267 N_avl 7.3
+text r1_hook 0.3 2.6
+text r_nox 7 8.3
+text r_nox 16.75 18.267
+text end 18.9 -1

@@ -1,0 +1,8 @@
+src remake/src/R6_IMG_8046.mov
+rep 0.0 1.933 N_avl 7.0
+rep 10.333 11.1 N_nox_camp_video 27.7
+rep 14.367 15.0 N_nox_camp_video 5.9
+rep 15.0 15.733 N_nox_camp_video 0.0
+text r6_hook 0 1.933
+text r_nox 14.367 15.733
+text end 27.6 -1

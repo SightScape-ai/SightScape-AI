@@ -1,0 +1,8 @@
+src remake/src/R7_IMG_8048.mov
+rep 6.1 7.1 N_nox_camp_video 27.7
+rep 9.8 10.833 N_nox_camp_video 9.9
+rep 21.733 23.0 N_avl 0.0
+rep 23.0 24.467 N_nox_jeddah_promo 63.2
+text r7_hook 0 2.25
+text r_nox 21.733 24.467
+text end 27.75 -1
