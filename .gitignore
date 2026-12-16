@@ -23,3 +23,8 @@ layali/src/
 layali/songs/*.wav
 layali/proxy/
 /layali/remake/src/
+/layali/cb/src/
+/layali/cb/pack/seg/
+/layali/cb/pack/*.mp4
+/layali/cb/pack/*.m4a
+/layali/songs/*.src

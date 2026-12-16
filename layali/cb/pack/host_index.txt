@@ -1,0 +1,12 @@
+hook_this_year_different F2397 src_in=0.00 start=0 dur=7.000000
+tour_by_buggy F2393 src_in=0.00 start=7.0 dur=6.000000
+dome_lounge F2331 src_in=1.60 start=13.0 dur=4.800000
+vip_lounge F2336 src_in=0.00 start=17.8 dur=4.600000
+vip_food F2338 src_in=9.10 start=22.4 dur=4.100000
+best_djs F2352 src_in=0.00 start=26.5 dur=3.000000
+projector_mountains F2352 src_in=17.30 start=29.5 dur=6.200000
+activities_list F2351 src_in=1.20 start=35.7 dur=6.800000
+ladies_dome F2370 src_in=0.00 start=42.5 dur=7.100000
+dates F2391 src_in=16.50 start=49.6 dur=6.700000
+comment_cta F2399 src_in=4.70 start=56.3 dur=6.000000
+see_you_there F2371 src_in=0.00 start=62.3 dur=3.600000
